@@ -19,7 +19,12 @@ public class YouWechat extends WechatSupport{
 上面代码的意思就是创建一个你自己的微信服务YouWechat.java必须继承wechat4j的WechatSupport。实现其``onText``事件。通过``String content = "test ok"``来设置回复的消息，然后使用``responseText(content)``进行消息回复，其中``responseText(content)``就是响应文本消息方法。
 ##wechat4j响应消息列表
 
-* responseText(String) 
-* responseText()
+* responseText  回复文本消息
+* responseImage 回复图片消息
+* responseVoice 回复语音消息
+* responseVideo 回复视频消息
+* responseMusic 回复音乐消息
+* responseNew   回复图文消息
+* responseNews  回复图文消息
 
 

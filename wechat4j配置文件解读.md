@@ -23,4 +23,4 @@ wechat.accessToken.server.class=
 ##wechat.accessToken.server.class
 此项是用来配置获取accessToken的中控服务器程序。 
 1. 如果不配置此项，那么获取accesstoken使用的wechat4j默认的中控服务器，即MemAccessTokenServer，这样token是保存在内存中，如果过期了会去刷新一下得到新的token。
-2. 如果你需要将accesstoken保存在数据库中，那么你就需要实现一个你自己的类来实现数据库操作,让后将你的类路径配置到此项中。并且在web.xml中配置一个监听器用来定时刷新accesstoken。具体的实现方法参见[用数据库保存accesstoken]()
+2. 如果你需要将accesstoken保存在数据库中，那么你就需要实现一个你自己的类来实现数据库操作,让后将你的类路径配置到此项中。并且在web.xml中配置一个监听器用来定时刷新accesstoken。具体的实现方法参见[Accesstoken中控服务器实现](https://github.com/sword-org/wechat4j/wiki/AccessToken%E4%B8%AD%E6%8E%A7%E6%9C%8D%E5%8A%A1%E5%99%A8)

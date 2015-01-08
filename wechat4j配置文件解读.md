@@ -1,4 +1,4 @@
-wechat4j的配置文件是wechat4j.properties。需要放置在项目src目录下。在wechat4j.jar中的META-INF下有一个wechat4j.sample.properties示例文件，你可以直接复制到项目src目录下，改名即可使用。
+wechat4j的配置文件是wechat4j.properties。需要放置在项目src目录下。在wechat4j.jar中的META-INF下有一个wechat4j.properties.sample示例文件，你可以直接复制到项目src目录下，改名即可使用。
 
 wechat4j.properties配置文件的内容如下：
 ```java
@@ -7,6 +7,7 @@ wechat.token=token
 wechat.encodingaeskey=encodingaeskey
 wechat.appid=appid
 wechat.appsecret=secret
+wechat.accessToken.server.class=
 ```
 
 ##wechat.url
@@ -18,5 +19,8 @@ wechat.appsecret=secret
 ##wechat.appid
 此项配置是你的appid，你可以登录微信公众平台，在开发模式下看到。
 ##wechat.appsecret
-此项配置是你的app secret信息，你可以登录微信公众平台，在开发模式下看到。
-
+此项配置是你的app secret信息，你可以登录微信公众平台，在开发模式下看到。 
+##wechat.accessToken.server.class
+此项是用来配置获取accessToken的中控服务器程序。 
+1. 如果不配置此项，那么获取accesstoken使用的wechat4j默认的中控服务器，即MemAccessTokenServer，这样token是保存在内存中，如果过期了会去刷新一下得到新的token。
+2. 如果你需要将accesstoken保存在数据库中，那么你就需要实现一个你自己的类来实现数据库操作,让后将你的类路径配置到此项中。并且在web.xml中配置一个监听器用来定时刷新accesstoken。具体的实现方法参见[用数据库保存accesstoken]()

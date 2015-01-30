@@ -29,6 +29,12 @@ wechat.appsecret=secret
 #this class must extend org.sword.wechat4j.token.DbAccessTokenServer
 #if no this property,then token server is default memery accesstoken server()
 wechat.accessToken.server.class=
+
+#jsapi_ticket customer server class name,
+#this class must extend  org.sword.wechat4j.token.server.CustomerServer
+#if no this property,then ticket server is default memery ticket server
+wechat.ticket.jsapi.server.class=
+
 ```
 你也可以在jar包的META-INF目录下找到wechat4j.properties.sample文件，复制到src目录下修改名称即可。wechat4j.properties配置文件的配置项意义参见[wechat4j配置文件解读](https://github.com/sword-org/wechat4j/wiki/wechat4j%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%A7%A3%E8%AF%BB)
 

@@ -41,4 +41,4 @@ wechat.ticket.jsapi.server.class=
  2. 如果你需要将accesstoken保存在数据库中，那么你就需要实现一个你自己的类来实现数据库操作,让后将你的类路径配置到此项中。并且在web.xml中配置一个监听器用来定时刷新accesstoken。具体的实现方法参见[Accesstoken中控服务器实现](https://github.com/sword-org/wechat4j/wiki/AccessToken%E4%B8%AD%E6%8E%A7%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 ##wechat.ticket.jsapi.server.class
- 此项是用来配置获取jsapi_ticket的中控服务器程序，配置上客户自定义的ticket管理程序类路径即可，配置方法同wechat.accessToken.server.class配置项
+ 此项是用来支持js-sdk的。用来配置获取jsapi_ticket的中控服务器程序，配置上客户自定义的ticket管理程序类路径即可，配置方法同wechat.accessToken.server.class配置项

@@ -77,7 +77,7 @@ public class Lejian extends WechatSupport{
 创建微信服务地址（微信公众平台中配置的自己服务器地址）servlet类。如果是springmvc则创建对应的controller，如果是struts则创建对应的action类。servlet类示例如下：
 ```java
   protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		Lejian lejian = new Lejian(request, TOKEN);
+!!!!!!!!!!EEEEERRRRRRRR!!!!Lejian lejian = new Lejian(request, TOKEN);!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 		String result = lejian.execute();
 		response.getOutputStream().write(result.getBytes());
 	}
